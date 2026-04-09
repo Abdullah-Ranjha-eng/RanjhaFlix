@@ -1,0 +1,606 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    transition: all 0.5s ease-in-out;
+}
+
+/* Navigation left side */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Hamburger icon */
+.hamburger {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    z-index: 11;
+    position: relative;
+    bottom: 3px;
+}
+
+/* Side menu */
+.side-menu {
+    position: fixed;
+    top: 80px;
+    left: -250px;
+    width: 130px;
+    height: 70%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 9px;
+    transition: 0.5s;
+    z-index: 20;
+}
+
+.side-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 3px 15px 16px;
+    font-size: 18px;
+}
+
+.side-menu a:hover {
+    color: grey;
+    transition: all 0.1s ease-in;
+}
+
+/* Show menu */
+.side-menu.active {
+    left: 0;
+    opacity: 0.7;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    transition: all 1s ease-in-out;
+    background: url("Images/bg2.jpg") no-repeat center center/cover;
+    /* background-position: center center; */
+    background-size: max(1340px, 100vw);
+    height: 80vh;
+    position: relative;
+}
+
+.main1 {
+    position: relative;
+    height: 80vh;
+}
+
+.main .box {
+    transition: all 1s ease-in-out;
+    background-color: black;
+    height: 80vh;
+    width: 100%;
+    opacity: 0.77;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    max-width: 90vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 90px;
+}
+
+nav img {
+    color: red;
+    width: 190px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    height: 82.4%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    color: white;
+    font-size: 1.7rem;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+}
+
+.hero span {
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.hero .span3 {
+    font-weight: bolder;
+    line-height: 1.1;
+    margin-top: 9px;
+
+}
+
+.hero :nth-child(3),
+.span3 {
+    line-height: 2.3;
+    margin-top: 5px;
+}
+
+.hero> :first-child {
+    font-size: 3rem;
+    font-weight: bolder;
+    line-height: 1;
+}
+
+.separation {
+    background-color: rgb(73, 73, 73);
+    height: 3px;
+}
+
+.btn {
+    padding: 3px 8px;
+    font-weight: bolder;
+    background-color: white;
+    border: 2px solid white;
+    background-color: transparent;
+    font-size: 16px;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    padding: 6px 16px;
+    margin: 0px 5px;
+    border: transparent;
+}
+
+.btn-red-sm:hover,
+.btn-red:hover {
+    background-color: rgb(214, 1, 1);
+}
+
+.btn-red {
+    color: white;
+    background-color: red;
+    padding: 12px 21px;
+    font-size: 18px;
+    border-radius: 7px;
+    border: transparent;
+    margin-top: 40px;
+}
+
+.main input {
+    margin: 20px 0px;
+    padding: 10px 30px;
+    font-size: 18px;
+    font-weight: bolder;
+    border-radius: 7px;
+    border: 1px solid rgb(151, 151, 151);
+    color: rgb(173, 173, 173);
+    background-color: rgba(23, 23, 23, 0.2);
+}
+
+/* Section first <<-----------------------------------------*/
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 75vw;
+    margin: auto;
+    color: white;
+}
+
+.gap {
+    margin: 7vh 0px;
+}
+
+/* Image container */
+.secimg {
+    position: relative;
+    width: 29vw;
+}
+
+/* Frame image */
+.secimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Video inside frame */
+.secimg video {
+    position: absolute;
+    top: 3%;
+    left: 19%;
+    width: 63%;
+    height: 60%;
+    object-fit: contain;
+    z-index: -1;
+}
+
+.first>div {
+    width: 70%;
+}
+
+.first .text :first-child {
+    font-size: 33px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.first .text :last-child {
+    font-family: sans-serif;
+    font-size: 21x;
+
+}
+
+.second img {
+    width: 400px;
+    margin: 49px 14px 58px 0px;
+    border-radius: 12px;
+}
+
+.third .text {
+    width: 500px;
+
+}
+
+.third img {
+    width: 400px;
+    margin: 49px 14px 58px 130px;
+    border-radius: 12px;
+}
+
+.fourth img {
+    width: 400px;
+    margin: 49px 14px 58px 0px;
+    border-radius: 12px;
+}
+
+/* FAQ's */
+.feq {
+    color: white;
+    padding: 34px;
+
+}
+
+.feq h2 {
+    text-align: center;
+    padding: 12px 0px;
+    font-family: sans-serif;
+    font-size: 1.6rem;
+}
+
+
+.feqbox {
+    transition: all 1s ease-in-out;
+    /*For smooth motion*/
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(58, 58, 58);
+    padding: 13px 14px;
+    max-width: 60vw;
+    margin: 10px auto;
+    font-family: sans-serif;
+}
+
+.feqbox:hover {
+    background-color: rgb(95, 95, 95);
+    transition: all 0.5s ease-in-out .0s;
+}
+
+.feqbox {
+    cursor: pointer;
+    flex-direction: column;
+}
+
+.question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.5s ease;
+    font-size: 15px;
+    margin-top: 10px;
+    color: lightgray;
+}
+
+.feqbox.active .answer {
+    max-height: 200px;
+}
+
+/* Footer */
+.footer {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    max-width: 60vw;
+    margin: auto;
+    font-family: sans-serif;
+    padding: 34px;
+
+}
+
+.footer-header {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.footer-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    color: white;
+}
+
+.footer-item {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer-item a {
+    color: white;
+    font-size: 16px;
+}
+
+
+@media screen and (max-width: 1150px) {
+
+    /* Navigation bar */
+    nav {
+        transition: all 1s ease-in-out;
+        max-width: 90vw;
+        height: 85px;
+
+    }
+
+    nav img {
+        width: 173px;
+    }
+
+    /* Home */
+    .main {
+        transition: all 1s ease-in-out;
+        height: 72vh;
+        background-size: max(1760px, 100vw);
+    }
+
+    .main .box {
+        height: 72vh;
+        transition: all 1s ease-in-out;
+    }
+
+    .hero> :first-child {
+        font-size: 2.6rem;
+        font-family: sans-serif;
+    }
+
+    .hero .span3 {
+        font-size: 22px;
+        font-family: sans-serif;
+    }
+
+    .hero :nth-child(3) {
+        font-size: 18px;
+        font-family: sans-serif;
+    }
+
+
+
+    /* Middle Pics */
+    .first {
+        flex-wrap: wrap;
+
+    }
+
+    .second,
+    .third,
+    .fourth {
+        margin: 23px auto;
+
+    }
+
+    .second,
+    .fourth {
+        flex-direction: column-reverse;
+    }
+
+    .same .secimg img {
+        /* width: 80vw; */
+    }
+
+    .third .secimg img {
+        width: 96%;
+        margin: 24px auto;
+    }
+
+    .second .secimg img {
+        width: 96%;
+        margin: 24px auto;
+    }
+
+    .fourth .secimg img {
+        width: 96%;
+        margin: 24px auto;
+    }
+
+    .third .text {
+        width: 52vw;
+    }
+
+    .first .text .h1 {
+        font-size: 1.3rem;
+    }
+
+    .first .text .p {
+        font-size: 0.9rem;
+    }
+
+
+    /* FAQ's */
+    .feq h2 {
+        padding: 12px 0px;
+        font-size: 1.2rem;
+    }
+
+    .feqbox {
+        padding: 10px 14px;
+        margin: 8px auto;
+    }
+
+    .feqbox :first-child {
+        font-size: 0.9rem;
+    }
+
+    /* Footer */
+    .footer-columns {
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+
+    }
+
+    .footer-item a {
+        font-size: 13px;
+    }
+
+    .footer-header {
+        margin-bottom: 23px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    /* For hamburger and R space */
+    .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    /* Side menu */
+    .side-menu {
+        top: 80px;
+        width: 95px;
+        padding-top: 9px;
+    }
+
+    .side-menu a {
+        padding: 15px 3px 15px 10px;
+        font-size: 14px;
+    }
+
+    #logo {
+        width: 42px;
+    }
+
+    .main {
+        transition: all 1s ease-in-out;
+        height: 72vh;
+        background-size: max(1350px, 100vw);
+    }
+
+    .main .box {
+        height: 72vh;
+        transition: all 1s ease-in-out;
+    }
+
+    .btn {
+        font-size: 15px;
+    }
+
+    .btn-red {
+        font-weight: normal;
+    }
+
+    .Email_section {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .btn-red {
+        padding: 12px 21px;
+        width: 140px;
+        margin: auto;
+    }
+
+    /* Home */
+    .hero {
+        margin: 0px 19px;
+    }
+
+    .main input {
+        margin: 25px auto;
+        width: 78%;
+        font-size: 15px;
+    }
+
+    .hero> :first-child {
+        font-size: 1.6rem;
+        font-family: sans-serif;
+    }
+
+    .hero .span3 {
+        font-size: 17px;
+        font-family: sans-serif;
+    }
+
+    .hero :nth-child(3) {
+        font-size: 15px;
+        font-family: sans-serif;
+    }
+}
+
+@media screen and (max-width: 260px) {
+
+    /* Side menu */
+    .side-menu {
+        top: 80px;
+        width: 100px;
+        padding-top: 9px;
+    }
+
+    .side-menu a {
+        padding: 15px 3px 15px 10px;
+        font-size: 14px;
+    }
+
+    #logo {
+        width: 40px;
+    }
+
+    .main input {
+        width: 72%;
+    }
+
+    .hero .span3 {
+        font-size: 16px;
+        font-family: sans-serif;
+    }
+
+    .hero :nth-child(3) {
+        font-size: 14px;
+        font-family: sans-serif;
+    }
+}

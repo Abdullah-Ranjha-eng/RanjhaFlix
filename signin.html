@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sign In - RanjhaFlix</title>
+    <link rel="stylesheet" href="signin.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: radial-gradient(circle at top, #5a0000, #1a0000 80%);
+            color: white;
+            height: 100%;
+        }
+
+        .cont {
+            display: flex;
+            justify-content: center;
+            height: 120px;
+        }
+
+        .logo {
+            width: 20vw;
+            height: 140px;
+        }
+
+        .signin-container {
+            width: 400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .signin-container h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 4px;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px;
+            border-radius: 5px;
+            border: 1px solid #555;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            font-size: 16px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: red;
+        }
+
+        .error {
+            color: #ff4d4d;
+            font-size: 13px;
+            height: 15px;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .btn {
+            width: 107.5%;
+            padding: 14px;
+            background: red;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: darkred;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cont"><img class="logo" src="Images/Rnjha-Flix.png"></div>
+
+    <div class="signin-container">
+        <h1>Enter your info to sign in</h1>
+        <p class="subtitle">Or get started with a new account.</p>
+
+        <form id="signinForm">
+
+            <div class="input-group">
+                <input type="text" id="email" placeholder="Email or mobile number">
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password">
+                <small class="error" id="passwordError"></small>
+            </div>
+
+            <button type="submit" class="btn">Continue</button>
+
+        </form>
+    </div>
+    <br><br>
+    <div class="separation"></div>
+    <footer>
+        <div class="footer">
+            <div class="footer-header">
+                <span>Questions? Contact us.</span>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-item">
+
+                    <a href="feq">FAQ</a>
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Accountss</a>
+                    <a href="feq">Media Center</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Jobs</a>
+                    <a href="feq">Cookie Preferences</a>
+                    <a href="feq">Legal Notices</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Only on Ranjhaflix</a>
+                    <a href="feq">Account </a>
+                    <a href="feq">Ways to Watch</a>
+                    <a href="feq">Corporate Information</a>
+                </div>
+
+                <div class="footer-item">
+                    <a href="feq">Contact Us</a>
+                    <a href="feq">Terms of Use</a>
+                    <a href="feq">Account</a>
+                    <a href="feq">Media</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const params = new URLSearchParams(window.location.search);
+            const emailFromURL = params.get("email");
+
+            if (emailFromURL) {
+                document.getElementById("email").value = emailFromURL;
+            }
+
+        });
+        const form = document.getElementById("signinForm");
+        const emailInput = document.getElementById("email");
+        const passwordInput = document.getElementById("password");
+
+        const emailError = document.getElementById("emailError");
+        const passwordError = document.getElementById("passwordError");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let isValid = true;
+
+            const emailValue = emailInput.value.trim();
+            const passwordValue = passwordInput.value.trim();
+
+            emailError.textContent = "";
+            passwordError.textContent = "";
+
+            // Email or Mobile Validation
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const mobilePattern = /^[0-9]{10}$/;
+
+            if (emailValue === "") {
+                emailError.textContent = "Please enter email or mobile number.";
+                isValid = false;
+            } else if (!emailPattern.test(emailValue) && !mobilePattern.test(emailValue)) {
+                emailError.textContent = "Enter a valid email or 10-digit mobile number.";
+                isValid = false;
+            }
+
+            // Password Validation
+            if (passwordValue === "") {
+                passwordError.textContent = "Password is required.";
+                isValid = false;
+            } else if (passwordValue.length < 6) {
+                passwordError.textContent = "Password must be at least 6 characters.";
+                isValid = false;
+            }
+
+            if (isValid) {
+                alert("Login Successful!");
+                window.location.href = "index.html"; // redirect
+            }
+        });
+        
+    </script>
+</body>
+
+</html>

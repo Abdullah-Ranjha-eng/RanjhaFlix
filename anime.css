@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    background-color: black;
+    font-family: Arial;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 40px;
+    font-size: 28px;
+    font-weight: bold;
+    color: red;
+}
+
+/* Hero */
+.hero {
+    padding: 0px 25px 40px 25px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+/* Row container */
+.row {
+    margin: 30px 94px;
+}
+
+.row h2 {
+    margin-bottom: 10px;
+}
+
+/* Scroll container */
+.row-container {
+    position: relative;
+}
+
+/* Anime list */
+.anime-list {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+}
+
+.anime-list::-webkit-scrollbar {
+    display: none;
+}
+
+/* Anime card */
+.card {
+    width: 300px;
+    height: 300px;
+    margin-right: 25px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.card img {
+    width: 175px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: scale(1.06);
+    z-index: 10;
+}
+
+/* Title */
+.card-title {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Scroll buttons */
+.scroll-btn {
+    position: absolute;
+    top: 40%;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 20;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    right: 0;
+}
+
+@media screen and (max-width: 1150px) {
+    .row {
+        margin: 30px 70px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .row {
+        margin: 30px 50px;
+    }
+
+    /* Anime card */
+    .card {
+        width: 300px;
+        height: 230px;
+        margin-right: 25px;
+    }
+
+    .card img {
+        width: 130px;
+        height: 180px;
+    }
+
+    .card-title {
+        font-size: 13px;
+        margin-top: 4px;
+    }
+}
+
+@media screen and (max-width: 260px) {}

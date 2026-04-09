@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ranjhaflix.com/movies/pk/</title>
+    <link rel="icon" type="image/png" href="Images/R.png">
+    <link rel="stylesheet" href="anime.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="main1">
+            <nav>
+                <div class="nav-left">
+                    <div class="hamburger" onclick="toggleMenu()">
+                        ☰
+                    </div>
+                    <img id="logo" src="Images/Rnjha-Flix.png">
+                </div>
+
+                <div>
+                    <button class="btn">English</button>
+                    <button class="btn btn-red-sm" onclick="goToSignIn()">Sign In</button>
+                </div>
+            </nav>
+
+            <!-- Side Menu -->
+            <div class="side-menu" id="sideMenu">
+                <a href="index.html">Home</a>
+                <a href="anime.html">Anime</a>
+                <a href="movies.html">Movies</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="box">
+
+            </div>
+            <div class="hero">
+                <span>Movies</span>
+                <span class="span3">Movies move us like nothing else can, whether they’re scary, funny, dramatic,</span>
+                <span style="line-height: 1;">romantic or anywhere in-between. So many titles, so much to
+                    experience.</span>
+                <div class="Email_section">
+                    <input type="text" id="searchInput" placeholder="Search here">
+                    <button class="btn btn-red" onclick="searchAnime()">Go</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="separation"></div><br><br>
+    <!-- Container where anime rows will be inserted dynamically -->
+    <div id="animeContainer"></div>
+
+    <div class="separation"></div>
+    <footer>
+        <div class="footer">
+            <div class="footer-header">
+                <span>Questions? Contact us.</span>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-item">
+
+                    <a href="feq">FAQ</a>
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Accountss</a>
+                    <a href="feq">Media Center</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Jobs</a>
+                    <a href="feq">Cookie Preferences</a>
+                    <a href="feq">Legal Notices</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Only on Ranjhaflix</a>
+                    <a href="feq">Account </a>
+                    <a href="feq">Ways to Watch</a>
+                    <a href="feq">Corporate Information</a>
+                </div>
+
+                <div class="footer-item">
+                    <a href="feq">Contact Us</a>
+                    <a href="feq">Terms of Use</a>
+                    <a href="feq">Account</a>
+                    <a href="feq">Media</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script src="movies.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Watch Anime</title>
+    <link rel="stylesheet" href="watch.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav>
+        <div class="nav-left">
+            <div class="hamburger" onclick="toggleMenu()">
+                ☰
+            </div>
+            <img id="logo" src="Images/Rnjha-Flix.png">
+        </div>
+
+        <div>
+                    <button class="btn">English</button>
+                    <button class="btn btn-red-sm" onclick="goToSignIn()">Sign In</button>
+                </div>
+    </nav>
+
+    <!-- Side Menu -->
+    <div class="side-menu" id="sideMenu">
+        <a href="index.html">Home</a>
+        <a href="anime.html">Anime</a>
+        <a href="movies.html">Movies</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+
+    <!-- Video Section -->
+    <div class="video-section">
+
+        <div class="video-container">
+            <video id="animeVideo" controls>
+                <source id="videoSource" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="anime-info">
+            <img src="Images/anime/solo.jfif" class="anime-poster">
+            <h2 id="animeTitle">Solo Leveling</h2>
+        </div>
+
+    </div>
+
+    <!-- Description -->
+    <div class="description">
+        <h3>Description</h3>
+        <p id="animeDescription">
+            Follows the adventures of Sung Jinwoo in a world full of monsters.
+            From weakest hunter to strongest warrior.
+        </p>
+    </div>
+
+    <div class="separation"></div>
+
+    <!-- Episodes -->
+    <div class="episodes">
+        <h3>Episodes</h3>
+        <div id="episodeList"></div>
+    </div>
+    <div class="separation"></div>
+    <footer>
+        <div class="footer">
+            <div class="footer-header">
+                <span>Questions? Contact us.</span>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-item">
+
+                    <a href="feq">FAQ</a>
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Accountss</a>
+                    <a href="feq">Media Center</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Jobs</a>
+                    <a href="feq">Cookie Preferences</a>
+                    <a href="feq">Legal Notices</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Only on Ranjhaflix</a>
+                    <a href="feq">Account </a>
+                    <a href="feq">Ways to Watch</a>
+                    <a href="feq">Corporate Information</a>
+                </div>
+
+                <div class="footer-item">
+                    <a href="feq">Contact Us</a>
+                    <a href="feq">Terms of Use</a>
+                    <a href="feq">Account</a>
+                    <a href="feq">Media</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function changeLogo() {
+                const logo = document.getElementById("logo");
+                if (!logo) return; // just in case
+                if (window.innerWidth >= 500) {
+                    logo.src = "Images/Rnjha-Flix.png";
+                } else {
+                    logo.src = "Images/R.png";
+                }
+            }
+
+            window.addEventListener("resize", changeLogo);
+            changeLogo(); // call once on load
+        });
+    </script>
+    <script src="watch.js"></script>
+</body>
+
+</html>

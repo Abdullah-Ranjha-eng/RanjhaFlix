@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ranjhaflix.com/search/pk/</title>
+    <link rel="icon" type="image/png" href="Images/R.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="anime.css">
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial;
+        }
+
+        .main2 h1 {
+            padding: 14px 99px;
+        }
+
+        .card {
+            width: 190px;
+            height: 290px;
+            margin: 0px;
+        }
+
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: flex-start;
+            /* centers horizontally */
+        }
+
+        .main2 {
+            padding: 50px;
+        }
+
+        #results p {
+            font-size: 20px;
+            margin: 10px 0;
+        }
+
+        .not-found {
+            color: red;
+            font-size: 22px;
+            margin-top: 20px;
+        }
+
+        @media screen and (max-width: 1150px) {
+            .row {
+                margin: 30px 70px;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .main2 h1 {
+                padding: 13px 35px;
+            }
+
+            .card {
+                width: 190px;
+                left: -50px;
+            }
+        }
+
+        @media screen and (max-width: 500px) {
+            .row {
+                justify-content: center;
+                /* center cards */
+            }
+
+            .card {
+                width: 190px;
+                height: 200px;
+            }
+
+            .main2 h1 {
+                padding: 13px 9px;
+                margin-bottom: -16px;
+                font-size: 23px;
+            }
+
+
+
+        }
+
+        @media screen and (max-width: 260px) {}
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="main1">
+            <nav>
+                <div class="nav-left">
+                    <div class="hamburger" onclick="toggleMenu()">
+                        ☰
+                    </div>
+                    <img id="logo" src="Images/Rnjha-Flix.png">
+                </div>
+
+                <div>
+                    <button class="btn">English</button>
+                    <button class="btn btn-red-sm" onclick="goToSignIn()">Sign In</button>
+                </div>
+            </nav>
+
+            <!-- Side Menu -->
+            <div class="side-menu" id="sideMenu">
+                <a href="index.html">Home</a>
+                <a href="anime.html">Anime</a>
+                <a href="movies.html">Movies</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="box">
+
+            </div>
+            <div class="hero">
+                <span>Anime</span>
+                <span class="span3">Action-packed adventures, offbeat comedies, inspirational stories -- these</span>
+                <span style="line-height: 1;">anime movies and TV shows have a style and spirit unlike anything
+                    else.</span>
+                <div class="Email_section">
+                    <input type="text" id="searchInput" placeholder="Search here">
+                    <button class="btn btn-red" onclick="searchAnime()">Go</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="separation"></div><br><br>
+    <div class="main2">
+        <h1>Search Results</h1>
+        <div id="results" class="row"></div>
+    </div>
+    <div class="separation"></div><br><br>
+    <footer>
+        <div class="footer">
+            <div class="footer-header">
+                <span>Questions? Contact us.</span>
+            </div>
+            <div class="footer-columns">
+                <div class="footer-item">
+
+                    <a href="feq">FAQ</a>
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Accountss</a>
+                    <a href="feq">Media Center</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Help Center</a>
+                    <a href="feq">Jobs</a>
+                    <a href="feq">Cookie Preferences</a>
+                    <a href="feq">Legal Notices</a>
+                </div>
+                <div class="footer-item">
+                    <a href="feq">Only on Ranjhaflix</a>
+                    <a href="feq">Account </a>
+                    <a href="feq">Ways to Watch</a>
+                    <a href="feq">Corporate Information</a>
+                </div>
+
+                <div class="footer-item">
+                    <a href="feq">Contact Us</a>
+                    <a href="feq">Terms of Use</a>
+                    <a href="feq">Account</a>
+                    <a href="feq">Media</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        // Copy FULL anime data from anime.js (with images)
+
+        const animeData = [
+
+            // Anime Series
+            { name: "Jujutsu Kaisen", img: "Images/yuji2.jpg" },
+            { name: "Death Note", img: "Images/Deathnote.jfif" },
+            { name: "Demon Slayer", img: "Images/demonslayer.jpg" },
+            { name: "Naruto", img: "Images/naruto.jpg" },
+            { name: "Attack on Titan", img: "Images/attack.jpg" },
+            { name: "Dragon Ball Z", img: "Images/dragonball.jfif" },
+            { name: "Hell Paradise", img: "Images/anime/hell.jpg" },
+            { name: "Blue Lock", img: "Images/anime/bluelock.jpg" },
+            { name: "Solo Leveling", img: "Images/anime/solo.jfif" },
+            { name: "Chainsaw Man", img: "Images/anime/chainsaw.jfif" },
+            { name: "Bleach", img: "Images/anime/bleech.jpg" },
+            { name: "Spy x Family", img: "Images/anime/spy-x.jpg" },
+            { name: "Tokyo Revengers", img: "Images/anime/TokyoR.jfif" },
+            { name: "Baki", img: "Images/anime/baki.jpg" },
+            { name: "Vinland Saga", img: "Images/anime/vinland.jpg" },
+            { name: "Mashle", img: "Images/anime/mashale.jfif" },
+            { name: "Kaiju No 8", img: "Images/anime/kaiju.jpg" },
+            { name: "Sakamoto Days", img: "Images/anime/sakamoto.jfif" },
+
+            // Anime Movies
+            { name: "Your Name", img: "Images/movies/your_name.jpg" },
+            { name: "A Silent Voice", img: "Images/movies/silent_voice.jpg" },
+            { name: "Spirited Away", img: "Images/movies/spirited_away.jfif" },
+            { name: "Weathering With You", img: "Images/movies/weathering_with_you.jpg" },
+            { name: "Suzume", img: "Images/movies/suzume.jpg" },
+            { name: "The Boy and the Heron", img: "Images/movies/the_boy_and_heron.jpg" },
+            { name: "Akira", img: "Images/movies/Akira.jpg" },
+            { name: "Princess Mononoke", img: "Images/movies/mononoke.jfif" },
+            { name: "Jujutsu Kaisen 0", img: "Images/movies/jjk.jfif" },
+            { name: "Demon Slayer Mugen Train", img: "Images/movies/demon_mugen.jfif" },
+            { name: "One Piece Film Red", img: "Images/movies/One_p.jfif" },
+            { name: "Dragon Ball Super Broly", img: "Images/movies/dragonball.jpg" },
+            { name: "Naruto The Last", img: "Images/movies/naruto_the_last.jpg" },
+            { name: "The First Slam Dunk", img: "Images/movies/salam.jpg" },
+            { name: "Blue Giant", img: "Images/movies/blue_giant.jfif" },
+            { name: "Gridman Universe", img: "Images/movies/gridman.jfif" }
+
+        ];
+
+        const params = new URLSearchParams(window.location.search);
+        const query = params.get("query");
+
+        const resultsDiv = document.getElementById("results");
+
+        if (query) {
+
+            const filtered = animeData.filter(anime =>
+                anime.name.toLowerCase().includes(query.toLowerCase())
+            );
+
+            if (filtered.length > 0) {
+
+                filtered.forEach(anime => {
+
+                    const card = document.createElement("div");
+                    card.className = "card";
+
+                    card.innerHTML = `
+                <img src="${anime.img}">
+                <div class="card-title">${anime.name}</div>
+            `;
+
+                    resultsDiv.appendChild(card);
+                });
+
+            } else {
+
+                resultsDiv.innerHTML = `
+            <div style="color:red; font-size:22px; margin-top:20px;">
+                Result Not Found
+            </div>
+        `;
+            }
+        }
+
+        function changeLogo() {
+            const logo = document.getElementById("logo");
+            if (window.innerWidth >= 500) {
+                logo.src = "Images/Rnjha-Flix.png";
+            } else {
+                logo.src = "Images/R.png";
+            }
+        }
+
+        window.addEventListener("load", changeLogo);
+        window.addEventListener("resize", changeLogo);
+
+        function toggleMenu() {
+            document.getElementById("sideMenu").classList.toggle("active");
+        }
+        function toggleFaq(element) {
+            element.classList.toggle("active");
+        }
+        function searchAnime() {
+            const input = document.getElementById("searchInput").value.trim();
+
+            if (input !== "") {
+                // Navigate to search page with query
+                window.location.href = "search.html?query=" + encodeURIComponent(input);
+            }
+        }
+        function goToSignIn() {
+        window.location.href = "signin.html";
+    }
+    </script>
+</body>
+
+</html>
